@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementos con FlexBox</title>
+    <style>
+        *{ margin: 0;box-sizing: border-box;}
+        header{
+            background-image:url("https://upload.wikimedia.org/wikipedia/commons/1/13/Campo_de_Criptana_Molinos_de_Viento_1.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original");
+            height: 300px;
+            background-size: cover;
+            background-position: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        header h1{
+            color: orange;
+            text-shadow: 5px 5px 5px white;
+        }
+         header h2{
+            color: blue;
+            text-shadow: 5px 5px 5px white;
+        }
+        #contenedor{
+            border: 2px solid red;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="contenedor">
+            <h1>Visite La Mancha</h1>
+            <h2>Tierra de Quijotes</h2>
+        </div>
+    </header>
+</body>
+</html>
